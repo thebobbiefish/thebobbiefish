@@ -2,7 +2,7 @@
 
 I'm a quantitative ecologist and technical rebreather diver, finishing an M.S. in Tropical Conservation Biology and Environmental Science (TCBES) at the University of Hawaiʻi at Hilo (expected 2027). My thesis, advised by Dr. Timothy Grabowski, estimates reef fish occupancy and biomass from NOAA CREP diver surveys (2010–2017, five Pacific regions). It shows how imperfect detection biases standard survey estimates.
 
-I taught myself the statistics, and I explain the work in plain words. My goal is a Ph.D. in mesophotic reef fish detection: new statistical methods and survey designs that keep me in the water.
+I taught myself the statistics, and I explain the work in plain words. My goal is a Ph.D. in reef fish detection: new statistical methods and survey designs that keep me in the water.
 
 ## Projects
 
@@ -17,7 +17,7 @@ R (`unmarked`, `RPresence`, `R2jags`, `ggplot2`) and Python. JAGS for Bayesian h
 
 ## Research interests
 
-Imperfect detection and occupancy modeling, hierarchical and Bayesian models, survey design, mesophotic and coral reef fish ecology, fisheries, and connectivity.
+Imperfect detection and occupancy modeling, hierarchical and Bayesian models, survey design, coral reef fish ecology, fisheries, and connectivity.
 
 ## Contact
 
