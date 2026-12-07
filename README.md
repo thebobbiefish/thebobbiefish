@@ -1,6 +1,6 @@
 # Bobbie J. Suarez
 
-I'm a quantitative ecologist and technical rebreather diver, finishing an M.S. in Tropical Conservation Biology and Environmental Science (TCBES) at the University of Hawaiʻi at Hilo (expected 2027). My thesis, advised by Dr. Timothy Grabowski, estimates reef fish occupancy and biomass from NOAA CREP diver surveys (2010–2017, five Pacific regions). It shows how imperfect detection biases standard survey estimates.
+I'm finishing an M.S. in Tropical Conservation Biology and Environmental Science (TCBES) at the University of Hawaiʻi at Hilo (expected 2027). My thesis, advised by Dr. Timothy Grabowski, estimates reef fish occupancy and biomass from NOAA CREP diver surveys (2010–2017, five Pacific regions). It shows how imperfect detection biases standard survey estimates.
 
 I am teaching myself the advanced statistics, and I try to explain the work in plain words. My goal is a Ph.D. in reef fish detection: new statistical methods and survey designs that keep me in the water.
 
