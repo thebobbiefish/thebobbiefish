@@ -6,6 +6,7 @@ I am teaching myself the advanced statistics, and I try to explain the work in p
 
 ## Projects
 
+- [reef-fish-occupancy-thesis-code](https://github.com/thebobbiefish/reef-fish-occupancy-thesis-code) — My original thesis code (RPresence occupancy models for five Pacific regions), the NOAA CREP input data, and a 2026 refit that reran and checked it.
 - [reef-fish-occupancy-correction](https://github.com/thebobbiefish/reef-fish-occupancy-correction) — Correcting reef fish survey estimates for imperfect detection with single-species occupancy models and goodness-of-fit testing.
 - [community-occupancy-jags](https://github.com/thebobbiefish/community-occupancy-jags) — A Bayesian community occupancy model in JAGS that borrows strength across species to estimate rare, cryptic fishes.
 - [occupancy-simulation-low-detection](https://github.com/thebobbiefish/occupancy-simulation-low-detection) — A simulation study of when occupancy models fail or work with two surveys per site and low detection.
