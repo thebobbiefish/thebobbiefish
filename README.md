@@ -17,7 +17,7 @@ R (`unmarked`, `RPresence`, `R2jags`, `ggplot2`) and Python. JAGS for Bayesian h
 
 ## Research interests
 
-Imperfect detection and occupancy modeling, hierarchical and Bayesian models, survey design, coral reef fish ecology, fisheries, and connectivity.
+Imperfect detection and occupancy modeling, hierarchical and Bayesian models, survey design, mesophotic and coral reef fish ecology, fisheries, and connectivity.
 
 ## Contact
 
